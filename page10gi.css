@@ -1,0 +1,45 @@
+
+
+.question{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin:10px 0 4px 0;
+    word-spacing: 2px;
+    
+}
+
+.ans{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    text-align: justify; 
+    
+    word-spacing: 4px;
+    margin: 0 0 20px 0;
+}
+
+.screen{
+    width:100%;
+    max-width: 850px;
+    margin:auto;
+    background-color:rgb(219, 219, 219) ;
+    
+}
+.screen2{
+    width:90%;
+    max-width: 800px;
+    margin:auto;
+    background-color:rgb(219, 219, 219) ;
+}
+
+body{
+    background:radial-gradient(circle, #006400 10%, #013A33 100%) ;
+}
+
+h1{
+    font-family: Arial, sans-serif;
+     text-align: center;
+      /* font-size: 39px; */
+       letter-spacing: 0.5px; 
+       border-bottom: 3px solid #0a3d62; 
+       padding-bottom: 10px; 
+}
